@@ -118,4 +118,4 @@ Python (pandas, NumPy, matplotlib) · Mixpanel · Google Forms · Claude (resear
 
 ---
 
-**Author:** [YOUR NAME] · [LinkedIn](YOUR_LINKEDIN_URL)
+**Author:** [ASMAA ADEL ] · [LinkedIn](https://www.linkedin.com/in/asmaa-adel-44435a204/)
